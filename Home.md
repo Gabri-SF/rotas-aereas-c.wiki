@@ -41,13 +41,4 @@ Para garantir a qualidade industrial do código, o projeto segue normas rigorosa
     * `./rotas2024 -L 2`: Pesquisa complexa com 2 escalas (sem ciclos).
 4. **Filtros Avançados:** Restrição por tempo de espera em escala e cálculo de distância acumulada.
 
----
-
-### 📖 Como navegar nesta Wiki?
-Utilize a barra lateral (ou os links abaixo) para aceder às secções detalhadas:
-* [Guia de Instalação e Compilação](Guia-de-Instalação)
-* [Manual de Comandos e Exemplos](Manual-de-Comandos)
-* [Formatos de Ficheiros de Dados](Formatos-de-Ficheiros)
-
----
 *Este projeto foi validado em ambiente Linux (Ubuntu Latest) e certificado com 0 erros de memória pelo Valgrind.*
